@@ -1,0 +1,1 @@
+do you what main.py contate BOT FACTORY DC:https://discord.gg/cmNFUpqjWb
